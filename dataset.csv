@@ -1,0 +1,11 @@
+horas_uso,temperatura_cpu,tipo_disco,ram_gb,edad_equipo,falla
+12000,70,SSD,32,4,1
+8000,60,HDD,16,3,0
+15000,80,SSD,64,5,1
+5000,55,HDD,8,2,0
+20000,85,SSD,128,6,1
+3000,50,HDD,8,1,0
+18000,78,SSD,32,5,1
+7000,65,HDD,16,3,0
+16000,82,SSD,64,5,1
+4000,58,HDD,8,2,0
